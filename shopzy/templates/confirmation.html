@@ -1,0 +1,124 @@
+{% include "header.html"%}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/confirmation.css' %}">
+</head>
+<body>
+
+<div class="box">
+  <h2>Confirm Your Order</h2>
+
+  <div class="grid">
+    <!-- Left: image -->
+    <div>
+      <img src="{{ ordata.image }}" alt="{{ ordata.name }}" class="img">
+    </div>
+
+    <!-- Right: product + price details -->
+    <div>
+      <h3 class="row">{{ ordata.name }}</h3>
+
+      <!-- Hidden price -->
+      <input type="hidden" id="price" value="{{ ordata.price }}">
+
+      <div class="row"><b>Price (Each):</b> ₹{{ ordata.price }}</div>
+
+      <div class="row">
+        <b>Quantity:</b>
+        <input type="number" id="quantity" name="quantity" value="{{ ordata.quantity|default:1 }}" min="1" max="5" onchange="updateTotals()">
+      </div>
+
+      <hr>
+      <div class="row"><b>Total:</b> <span id="total">₹{{ ordata.total }}</span></div>
+      <div class="row"><b>GST (18%):</b> <span id="gst">₹{{ ordata.gst_amount }}</span></div>
+      <div class="row"><b>Discount (10%):</b> <span id="discount">₹{{ ordata.discount_amount }}</span></div>
+      <div class="row price"><b>Final Amount:</b> <span id="final">₹{{ ordata.final_total }}</span></div>
+    </div>
+  </div>
+
+  <!-- 🔹 Checkout Form -->
+  <form method="POST" action="/confirmation/">
+    {% csrf_token %}
+
+    <!-- Hidden product data -->
+    <input type="hidden" name="name" value="{{ ordata.name }}">
+    <input type="hidden" name="category" value="{{ ordata.category }}">
+    <input type="hidden" name="image" value="{{ ordata.image }}">
+    <input type="hidden" name="price" value="{{ ordata.price }}">
+    <input type="hidden" name="quantity" id="hidden_quantity" value="{{ ordata.quantity|default:1 }}">
+    <input type="hidden" name="total" id="hidden_total" value="{{ ordata.total }}">
+    <input type="hidden" name="gst_amount" id="hidden_gst" value="{{ ordata.gst_amount }}">
+    <input type="hidden" name="discount_amount" id="hidden_discount" value="{{ ordata.discount_amount }}">
+    <input type="hidden" name="final_total" id="hidden_final" value="{{ ordata.final_total }}">
+
+    <h3>Customer Details</h3>
+    <div class="row"><label>Full Name:</label>
+      <input type="text" name="fullname" required>
+    </div>
+    <div class="row"><label>Email:</label>
+      <input type="email" name="email" required>
+    </div>
+    <div class="row"><label>Phone Number:</label>
+      <input type="tel" name="phone" required pattern="[0-9]{10}">
+    </div>
+    <div class="row"><label>Address:</label>
+      <textarea name="address" rows="3" required></textarea>
+    </div>
+    <div class="row"><label>Payment Method:</label>
+      <select name="payment" required>
+        <option value="">-- Select Payment Method --</option>
+        <option value="cod">Cash on Delivery</option>
+        <option value="upi">UPI</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="netbanking">Net Banking</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn primary">✅ Confirm Buy</button>
+  </form>
+
+  <!-- (Optional) Back to cart/home -->
+  <form action="/home/">
+    <button type="submit" class="btn ghost">← Continue Shopping</button>
+  </form>
+
+</div>
+
+<!-- 🔹 JavaScript for live calculation -->
+<script>
+  function updateTotals() {
+    let price = parseFloat("{{ ordata.price }}");
+    let qtyInput = document.getElementById("quantity");
+    let qty = parseInt(qtyInput.value);
+
+    if (qty < 1) qty = 1;
+    if (qty > 5) qty = 5;
+    qtyInput.value = qty;
+
+    let total = price * qty;
+    let gst = total * 0.18;
+    let discount = total * 0.10;
+    let finalAmount = total + gst - discount;
+
+    // Update display
+    document.getElementById("total").innerText = "₹" + total.toFixed(2);
+    document.getElementById("gst").innerText = "₹" + gst.toFixed(2);
+    document.getElementById("discount").innerText = "₹" + discount.toFixed(2);
+    document.getElementById("final").innerText = "₹" + finalAmount.toFixed(2);
+
+    // Update hidden inputs (for backend)
+    document.getElementById("hidden_quantity").value = qty;
+    document.getElementById("hidden_total").value = total.toFixed(2);
+    document.getElementById("hidden_gst").value = gst.toFixed(2);
+    document.getElementById("hidden_discount").value = discount.toFixed(2);
+    document.getElementById("hidden_final").value = finalAmount.toFixed(2);
+  }
+</script>
+
+</body>
+</html>
+{% include "footer.html"%}

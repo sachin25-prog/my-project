@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.help-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.help-section h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #007bff;
+  text-align: center;
+}
+
+.intro {
+  font-size: 18px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 24px;
+  margin-top: 25px;
+  color: #444;
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+}
+
+.faq p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.faq strong {
+  color: #000;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

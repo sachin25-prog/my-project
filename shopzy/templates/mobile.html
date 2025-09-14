@@ -1,0 +1,673 @@
+{% include 'header.html' %}
+{% load static %} 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/mobile.css' %}">
+</head>
+<body>
+
+
+  <section class="deals-section">
+    <h2>shopzy22</h2>
+    <div class="deals-row">
+
+      
+      <div class="product-card">
+<!-- realme -->
+        <img src="{% static 'images/Realme 12 Pro-.jpg' %}" alt="Product 1">
+        <h3>Realme 12 Pro+</h3>
+        <p>Blue,256 GB,RAM 12</p>
+        <p class="price">₹14,999</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 12 Pro+"/>
+          <input type="hidden" name="price" value="14999"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 12 Pro-.jpg' %}"/>
+
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 12 Pro+"/>
+          <input type="hidden" name="price" value="14999"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 12 Pro-.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+    
+      <div class="product-card">
+        <img src="{% static 'images/Realme 10 pro.jpg' %}" alt="Product 2">
+        <h3>Realme 10 Pro+</h3>
+        <p>Hyperspace,256 GB,RAM 12</p>
+        <p class="price">₹25,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 10 Pro+"/>
+          <input type="hidden" name="price" value="25000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 10 Pro.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 10 Pro+"/>
+          <input type="hidden" name="price" value="25000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 10 Pro.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+        </form>
+      </div>
+
+    
+      <div class="product-card">
+        <img src="{% static 'images/Realme 14 5G.jpg' %}"alt="Product 3">
+        <h3>Realme 14 5G</h3>
+        <p>Glass Gold,128GB,RAM 8</p>
+        <p class="price">₹21,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 14 5G"/>
+          <input type="hidden" name="price" value="21000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 14 5G.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 14 5G"/>
+          <input type="hidden" name="price" value="21000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 14 5G.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/realme C30s.jpg' %}" alt="Product 4">
+        <h3>Realme C30s</h3>
+        <p>Black,128GB,RAM 6</p>
+        <p class="price">₹12,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme C30s"/>
+          <input type="hidden" name="price" value="12000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme C30s.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme C30s"/>
+          <input type="hidden" name="price" value="12000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme C30s.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/realme narzo 80.jpg' %}" alt="Product 5">
+        <h3>Realme Narzo 80</h3>
+        <p class="price">₹20,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme Narzo 80"/>
+          <input type="hidden" name="price" value="20000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme narzo 80.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme Narzo 80"/>
+          <input type="hidden" name="price" value="20000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme narzo 80.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/realmeC71.jpg' %}" alt="Product 6">
+        <h3>Realme C71</h3>
+        <p>Blue,126 GB,RAM 12</p>
+        <p class="price">₹15,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme C71"/>
+          <input type="hidden" name="price" value="15000"/>
+          <input type="hidden" name="image" value="{% static 'images/realmeC71.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme C71"/>
+          <input type="hidden" name="price" value="15000"/>
+          <input type="hidden" name="image" value="{% static 'images/realmeC71.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+         <div class="product-card">
+        <img src="{% static 'images/realme note50.jpg' %}" alt="Product 7">
+        <h3>Realme Note 50</h3>
+        <p>Black,128GB,RAM 6</p>
+        <p class="price">₹15,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme Note 50"/>
+          <input type="hidden" name="price" value="15000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme note50.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme Note 50"/>
+          <input type="hidden" name="price" value="15000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme note50.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/realme nazo 70.jpg' %}" alt="Product 8">
+        <h3>Realme Nazo 70</h3>
+        <p>Black,256GB,RAM 6</p>
+        <p class="price">₹15,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme Nazo 70"/>
+          <input type="hidden" name="price" value="15000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme nazo 70.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme Nazo 70"/>
+          <input type="hidden" name="price" value="15000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme nazo 70.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/Realme 11 Pro 5G.jpg' %}" alt="Product 9">
+        <h3>Realme 11 Pro 5G</h3>
+        <p class="price">₹25,000</p>
+        <p>White,128GB,RAM 8</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 11 Pro 5G"/>
+          <input type="hidden" name="price" value="25000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 11 Pro 5G.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 11 Pro 5G"/>
+          <input type="hidden" name="price" value="25000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 11 Pro 5G.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/realme 14pro.jpg' %}" alt="Product 10">
+        <h3>Realme 14 Pro</h3>
+        <p>Black,256GB,RAM 8</p>
+        <p class="price">₹26,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 14 Pro"/>
+          <input type="hidden" name="price" value="26000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme 14pro.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 14 Pro"/>
+          <input type="hidden" name="price" value="26000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme 14pro.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+        <div class="product-card">
+        <img src="{% static 'images/Realme 13 Plus.jpg' %}" alt="Product 11">
+        <h3>Realme 13 Plus</h3>
+        <p class="price">₹16,000</p>
+        <p>Voilet,128GB,RAM 8</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 13 Plus"/>
+          <input type="hidden" name="price" value="16000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 13 Plus.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 13 Plus"/>
+          <input type="hidden" name="price" value="16000"/>
+          <input type="hidden" name="image" value="{% static 'images/Realme 13 Plus.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/realme12 pro.jpg' %}" alt="Product 12">
+        <h3>Realme 12 Pro</h3>
+        <p class="price">₹21,000</p>
+        <p>Blue,256GB,RAM 8</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 12 Pro"/>
+          <input type="hidden" name="price" value="21000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme12 pro.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Realme 12 Pro"/>
+          <input type="hidden" name="price" value="21000"/>
+          <input type="hidden" name="image" value="{% static 'images/realme12 pro.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+
+
+         <!-- samsung -->
+      <div class="product-card">
+        <img src="{% static 'images/samsung a55.jpg' %}" alt="Product 13">
+        <h3>Samsung Galaxy A55</h3>
+        <p>Black,128GB,RAM 6</p>
+        <p class="price">₹28,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Samsung Galaxy A55"/>
+          <input type="hidden" name="price" value="28000"/>
+          <input type="hidden" name="image" value="{% static 'images/samsung a55.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Samsung Galaxy A55"/>
+          <input type="hidden" name="price" value="28000"/>
+          <input type="hidden" name="image" value="{% static 'images/samsung a55.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/samsung Galaxy.jpg' %}" alt="Product 14">
+        <h3>Samsung Galaxy S24</h3>
+        <p>Silver,128GB,RAM 8</p>
+        <p class="price">₹79,999</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Samsung Galaxy S24"/>
+          <input type="hidden" name="price" value="79000"/>
+          <input type="hidden" name="image" value="{% static 'images/samsung Galaxy.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Samsung Galaxy S24"/>
+          <input type="hidden" name="price" value="79000"/>
+          <input type="hidden" name="image" value="{% static 'images/samsung Galaxy.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/samsung.jpg' %}" alt="Product 15">
+        <h3>Samsung Galaxy S9+</h3>
+        <p>Rose,256GB,RAM 8</p>
+        <p class="price">₹22,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Samsung Galaxy S9+"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/samsung.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Samsung Galaxy S9+"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/samsung.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/Redmi 12 4G.jpg' %}" alt="Product 16">
+        <h3>Redmi 12 4G</h3>
+        <p>Blue,128GB,RAM 12</p>
+        <p class="price">₹20,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Redmi 12 4G"/>
+          <input type="hidden" name="price" value="20000"/>
+          <input type="hidden" name="image" value="{% static 'images/Redmi 12 4G.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Redmi 12 4G"/>
+          <input type="hidden" name="price" value="20000"/>
+          <input type="hidden" name="image" value="{% static 'images/Redmi 12 4G.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/Redmi Note 12 5G.jpg' %}" alt="Product 17">
+        <h3>Redmi Note 12 5G</h3>
+        <p>Black,256GB,RAM 12</p>
+        <p class="price">₹30,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Redmi Note 12 5G"/>
+          <input type="hidden" name="price" value="30000"/>
+          <input type="hidden" name="image" value="{% static 'images/Redmi Note 12 5G.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Redmi Note 12 5G"/>
+          <input type="hidden" name="price" value="30000"/>
+          <input type="hidden" name="image" value="{% static 'images/Redmi Note 12 5G.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+         <div class="product-card">
+        <img src="{% static 'images/REDMI A5 (2025).jpg' %}" alt="Product 18">
+        <h3>REDMI A5 </h3>
+        <p>Black,128GB,RAM 4</p>
+        <p class="price">₹32,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Redmi A5"/>
+          <input type="hidden" name="price" value="32000"/>
+          <input type="hidden" name="image" value="{% static 'images/REDMI A5.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Redmi A5"/>
+          <input type="hidden" name="price" value="32000"/>
+          <input type="hidden" name="image" value="{% static 'images/REDMI A5.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+<!-- oppo -->
+       <div class="product-card">
+        <img src="{% static 'images/OPPO Reno11 F.jpg' %}" alt="Product 19">
+        <h3>Oppo Reno11 F 5G</h3>
+        <p>Blue,128GB,RAM 12</p>
+        <p class="price">₹30,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo Reno11 F 5G"/>
+          <input type="hidden" name="price" value="30000"/>
+          <input type="hidden" name="image" value="{% static 'images/OPPO Reno11 F.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo Reno11 F 5G"/>
+          <input type="hidden" name="price" value="30000"/>
+          <input type="hidden" name="image" value="{% static 'images/OPPO Reno11 F.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/oppo 1.jpg' %}" alt="Product 20">
+        <h3>Oppo A1 5G</h3>
+        <p>Green,128GB,RAM 4</p>
+        <p class="price">₹12,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo A1 5G"/>
+          <input type="hidden" name="price" value="12000"/>
+          <input type="hidden" name="image" value="{% static 'images/oppo 1.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo A1 5G"/>
+          <input type="hidden" name="price" value="12000"/>
+          <input type="hidden" name="image" value="{% static 'images/oppo 1.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/OPPO A1 5G.jpg' %}" alt="Product 21">
+        <h3>Oppo A11 5G</h3>
+        <p>Yellow,256GB,RAM 12</p>
+        <p class="price">₹79,999</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Oppo A11 5G"/>
+          <input type="hidden" name="price" value="79000"/>
+          <input type="hidden" name="image" value="{% static 'images/OPPO A1 5G.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Oppo A11 5G"/>
+          <input type="hidden" name="price" value="79000"/>
+          <input type="hidden" name="image" value="{% static 'images/OPPO A1 5G.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/Oppo A78 5G.jpg' %}" alt="Product 22">
+        <h3>Oppo A78 5G</h3>
+        <p>Black,128GB,RAM 8</p>
+        <p class="price">₹22,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo A78 5G"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/Oppo A78 5G.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo A78 5G"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/Oppo A78 5G.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+      <div class="product-card">
+        <img src="{% static 'images/oppo2.jpg' %}" alt="Product 23">
+        <h3>Oppo A2 5G</h3>
+        <p>Green,128GB,RAM 4</p>
+        <p class="price">₹12,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo A2 5G"/>
+          <input type="hidden" name="price" value="12000"/>
+          <input type="hidden" name="image" value="{% static 'images/oppo2.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="oppo A2 5G"/>
+          <input type="hidden" name="price" value="12000"/>
+          <input type="hidden" name="image" value="{% static 'images/oppo2.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+<!-- moto -->
+       <div class="product-card">
+        <img src="{% static 'images/moto1.jpg' %}" alt="Product 24">
+        <h3>Moto G15</h3>
+        <p>Black,128GB,RAM 8</p>
+        <p class="price">₹22,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto1.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto1.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/moto 2.jpg' %}" alt="Product 25">
+        <h3>Moto G15</h3>
+        <p>Green,128GB,RAM 8</p>
+        <p class="price">₹22,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 2.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 2.jpg' %}"/>
+          <button type="submit">BUY</button>
+       
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/moto 3.jpg' %}" alt="Product 26">
+        <h3>Moto G35 5G</h3>
+        <p>Dark Green,128GB,RAM 8</p>
+        <p class="price">₹21,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G35 5G"/>
+          <input type="hidden" name="price" value="21000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 3.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G35 5G"/>
+          <input type="hidden" name="price" value="21000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 3.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/moto 4.jpg' %}" alt="Product 27">
+        <h3>Moto G15</h3>
+        <p>Blue,256GB,RAM 8</p>
+        <p class="price">₹22,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 4.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 4.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+       <div class="product-card">
+        <img src="{% static 'images/moto 5.jpg' %}" alt="Product 28">
+        <h3>Moto G15</h3>
+        <p>Blue,256GB,RAM 8</p>
+        <p class="price">₹22,000</p>
+        <form method="POST" action="/Addcart/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 5.jpg' %}"/>
+          <button type="submit">Add to Cart</button>
+        </form>
+        <form method="POST" action="/buy/">
+          {% csrf_token %}
+          <input type="hidden" name="category" value="mobile"/>
+          <input type="hidden" name="name" value="Moto G15"/>
+          <input type="hidden" name="price" value="22000"/>
+          <input type="hidden" name="image" value="{% static 'images/moto 5.jpg' %}"/>
+          <button type="submit">BUY</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+
+
+
+
+
+
+
+
+{% include "footer.html" %}
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,74 @@
+{% load static %}
+{% include "header.html" %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopzy</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="{% static 'css/dash.css' %}">
+</head>
+<body>
+  <div class="main">
+    <div class="swiper slide">
+      <div class="swiper-wrapper wrapper">
+        <div class="swiper-slide slide">
+          <img src="{% static 'images/front1.jpg' %}" class="image" alt="Slide 1">
+          <div class="image-data">
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide slide">
+          <img src="{% static 'images/front2.jpg' %}" class="image" alt="Slide 2">
+          <div class="image-data">
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide slide">
+          <img src="{% static 'images/front3.jpg' %}" class="image" alt="Slide 3">
+          <div class="image-data">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Navigation -->
+      <div class="swiper-button-next nav-btn"></div>
+      <div class="swiper-button-prev nav-btn"></div>
+
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <!-- Swiper Init -->
+  <script>
+    const swiper = new Swiper(".slide", {
+      loop: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+
+</body>
+</html>
+
+{% include "footer.html" %}

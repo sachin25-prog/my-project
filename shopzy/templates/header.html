@@ -1,0 +1,51 @@
+{% load static %} 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/header.css' %}"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="#" class="logo">shopzy</a>
+      <nav class="navbar">
+        <a href='/home/'>Home</a>
+         <div class="dropdown">
+          <button class="dropbtn" onclick="toggleDropdown()">Category ▾</button>
+          <div class="dropdown-content" id="dropdownMenu">
+            <a href='/mobile/'>Mobile</a>
+            <a href='/laptop/'>Laptop</a>
+            <a href='/smartwatch/'>Smartwatch</a>
+            <a href='/kitchen/'>Kitchen</a>
+            <a href='/electronics/'>Electronics</a>
+            <a href='/bags/'>Bags</a>
+            <a href='/toys/'>Toys</a>
+            <a href='/sports/'>Sports</a>
+
+          </div>
+        </div>
+
+        <a href="/cart/">Cart</a>
+         <div class="dropdown">
+          <button class="dropbtn" onclick="toggleDropdown()">Settings ▾</button>
+          <div class="dropdown-content" id="dropdownMenu">
+            <a href="/profile/">Profile</a>
+            <a href="/about/">About</a> 
+            <a href="/contact/">Contact</a>
+            <a href="/help/">Help</a>         
+            <a href="/logout/">Logout</a>
+          </div>
+      </nav>
+    </div>
+  </header>
+
+  <script src="script.js"></script>
+</body>
+</html>

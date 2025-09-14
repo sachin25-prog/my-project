@@ -1,0 +1,55 @@
+{% include "header.html" %}
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopzy</title>
+    <link rel="stylesheet" href="{% static 'css/cart.css' %}">
+</head>
+<body>
+  {% if messages %}
+    {% for message in messages %}
+      <div class="alert alert-{{ message.tags }}">
+          {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+
+  <div class="cart-container">
+    {% if cart_items %}
+      {% for item in cart_items %}
+        <div class="cart-item">
+          <img src="{{ item.image }}" alt="Image" class="cart-img" />
+          <h3 class="cart-name">{{ item.name }}</h3>
+          <p class="cart-price">₹ {{ item.price }}</p>
+
+          <!-- Remove Button -->
+          <form method="POST" action="{% url 'remove' item.id %}">
+            {% csrf_token %}
+            <button type="submit" class="remove-btn">Remove</button>
+          </form>
+
+          <!-- Buy Now Button -->
+          <form method="POST" action="/buy/">
+            {% csrf_token %}
+            <input type="hidden" name="name" value="{{ item.name }}">
+            <input type="hidden" name="price" value="{{ item.price }}">
+            <input type="hidden" name="image" value="{{ item.image }}">
+            <input type="hidden" name="quantity" value="1" min="1" max="5"/>
+            <input type="hidden" name="total" value="{{ item.total }}">
+            <input type="hidden" name="gst_amount" value="{{ item.gst_amount }}">
+            <input type="hidden" name="discount_amount" value="{{ item.discount_amount }}">
+            <input type="hidden" name="final_total" value="{{ item.final_total }}">
+            <button type="submit" class="buy-btn"><i class="bx bxs-bolt"></i> Buy Now</button>
+          </form>
+        </div>
+      {% endfor %}
+    {% endif %}
+  </div>
+</body>
+</html>
+
+{% include "footer.html" %}

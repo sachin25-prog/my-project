@@ -1,0 +1,64 @@
+
+{% include 'header.html' %}
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help & FAQ - Shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/help.css' %}">
+</head>
+<body>
+
+  <section class="help-section">
+    <h1>Help & Frequently Asked Questions</h1>
+    <p class="intro">
+      Welcome to Shopzy Help Center! Here, we have collected answers to some of the most common questions
+      our customers ask. If you cannot find what you are looking for, please feel free to contact our
+      customer service team through the <a href="/contact">Contact Page</a>.
+    </p>
+
+    <div class="faq">
+      <h2>1. Ordering & Account</h2>
+      <p><strong>Q: Do I need an account to place an order?</strong></p>
+      <p>A: Yes, creating an account allows you to track your orders, save your address details, and receive special offers.</p>
+
+      <p><strong>Q: How do I reset my password?</strong></p>
+      <p>A: Go to the Login page, click on "Forgot Password" and follow the instructions sent to your email.</p>
+
+      <h2>2. Payment</h2>
+      <p><strong>Q: What payment methods are accepted?</strong></p>
+      <p>A: We accept Credit Cards, Debit Cards, UPI, Net Banking, and Cash on Delivery for selected products.</p>
+
+      <p><strong>Q: Is my payment secure?</strong></p>
+      <p>A: Absolutely. We use industry-standard SSL encryption to protect your payment details.</p>
+
+      <h2>3. Shipping & Delivery</h2>
+      <p><strong>Q: How long does delivery take?</strong></p>
+      <p>A: Orders are usually delivered within 3–7 business days depending on your location.</p>
+
+      <p><strong>Q: Can I track my order?</strong></p>
+      <p>A: Yes, once your order is shipped, you will receive a tracking link via email and SMS.</p>
+
+      <h2>4. Returns & Refunds</h2>
+      <p><strong>Q: What is your return policy?</strong></p>
+      <p>A: Products can be returned within 7 days of delivery if they are unused and in original condition.</p>
+
+      <p><strong>Q: How long does it take to get a refund?</strong></p>
+      <p>A: Refunds are processed within 5–10 business days after the returned product is inspected.</p>
+
+      <h2>5. Customer Support</h2>
+      <p><strong>Q: How can I contact customer service?</strong></p>
+      <p>A: You can email us at <a href="mailto:support@shopzy.com">support@shopzy.com</a> or call our helpline at +91-1234567890 (9 AM – 6 PM, Mon–Sat).</p>
+
+      <p><strong>Q: Do you provide 24/7 support?</strong></p>
+      <p>A: At the moment, our support is available during business hours only.</p>
+    </div>
+  </section>
+
+</body>
+</html>
+{% include 'footer.html' %}

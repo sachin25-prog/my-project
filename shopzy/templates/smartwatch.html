@@ -1,0 +1,571 @@
+{% include "header.html" %}
+{% load static %} 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/watch.css' %}">
+</head>
+<body>
+  <section class="deals-section">
+    <h2>shopzy22</h2>
+    <div class="deals-row">
+        <div class="product-card">
+            <img src="{% static 'images/watch1.jpg' %}" alt="Product 1">
+            <h3>Samsung Galaxy</h3>
+            <p>Watch 8,water resistant</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch2.jpg' %}" alt="Product 2">
+            <h3>Samsung Galaxy PRO</h3>
+            <p>Watch 9,water resistant</p>
+            <p class="price">₹2500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy PRO"/>
+              <input type="hidden" name="price" value="2500"/>
+              <input type="hidden" name="image" value="{% static 'images/watch2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy PRO"/>
+              <input type="hidden" name="price" value="2500"/>
+              <input type="hidden" name="image" value="{% static 'images/watch2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch3.jpg' %}" alt="Product 3">
+            <h3>Samsung Galaxy 7</h3>
+            <p>Watch 7,water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch4.jpg' %}" alt="Product 4">
+            <h3>Samsung Galaxy Pro6</h3>
+            <p>Watch 6,water resistant</p>
+            <p class="price">₹500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy Pro6"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/watch4.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy Pro6"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/watch4.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch5.jpg' %}" alt="Product 5">
+            <h3>Samsung Galaxy 5</h3>
+            <p>Watch 5,water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy 6"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch5.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Samsung Galaxy 6"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch5.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch6.jpg' %}" alt="Product 6">
+            <h3>Boat Watch</h3>
+            <p>Watch 3,water resistant</p>
+            <p class="price">₹4000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat watch"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch6.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat watch"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch6.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch7.jpg' %}" alt="Product 7">
+            <h3>Boat</h3>
+            <p>Amold,water resistant</p>
+            <p class="price">₹5000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat"/>
+              <input type="hidden" name="price" value="5000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch7.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat"/>
+              <input type="hidden" name="price" value="5000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch7.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch8.jpg' %}" alt="Product 8">
+            <h3>Boat Watch</h3>
+            <p>Led,water resistant</p>
+            <p class="price">₹45009</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat watch"/>
+              <input type="hidden" name="price" value="45009"/>
+              <input type="hidden" name="image" value="{% static 'images/watch8.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat watch"/>
+              <input type="hidden" name="price" value="45009"/>
+              <input type="hidden" name="image" value="{% static 'images/watch8.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch9.jpg' %}" alt="Product 9">
+            <h3>Boat Watch</h3>
+            <p>HD Watch,water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat Watch"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch9.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat Watch"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch9.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch10.jpg' %}" alt="Product 10">
+            <h3>Smartwatch</h3>
+            <p class="price">₹400</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch"/>
+              <input type="hidden" name="price" value="400"/>
+              <input type="hidden" name="image" value="{% static 'images/watch10.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch"/>
+              <input type="hidden" name="price" value="400"/>
+              <input type="hidden" name="image" value="{% static 'images/watch10.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch11.jpg' %}" alt="Product 11">
+            <h3>Smartwatch Pro</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹750</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch Pro"/>
+              <input type="hidden" name="price" value="750"/>
+              <input type="hidden" name="image" value="{% static 'images/watch11.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch Pro"/>
+              <input type="hidden" name="price" value="750"/>
+              <input type="hidden" name="image" value="{% static 'images/watch11.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch12.jpg' %}" alt="Product 12">
+            <h3>Noise Watch</h3>
+            <p>Amold,water resistant</p>
+            <p class="price">₹1350</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Watch"/>
+              <input type="hidden" name="price" value="1350"/>
+              <input type="hidden" name="image" value="{% static 'images/watch12.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Watch"/>
+              <input type="hidden" name="price" value="1350"/>
+              <input type="hidden" name="image" value="{% static 'images/watch12.jpg' %}"/>
+              <button type="submit">BUY</button>
+
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch13.jpg' %}" alt="Product 13">
+            <h3>Noise Pro</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹1500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Pro"/>
+              <input type="hidden" name="price" value="1500"/>
+              <input type="hidden" name="image" value="{% static 'images/watch13.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Pro"/>
+              <input type="hidden" name="price" value="1500"/>
+              <input type="hidden" name="image" value="{% static 'images/watch13.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch14.jpg' %}" alt="Product 14">
+            <h3>Noise</h3>
+            <p>LED Display,water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch14.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch14.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch15.jpg' %}" alt="Product 15">
+            <h3>Noise pro1</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹3000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Pro1"/>
+              <input type="hidden" name="price" value="3000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch15.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Pro1"/>
+              <input type="hidden" name="price" value="3000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch15.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch16.jpg' %}" alt="Product 16">
+            <h3>Noise Pro 5</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Pro 5"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch16.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise Pro 5"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch16.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch17.jpg' %}" alt="Product 17">
+            <h3>Smartwatch pro 6</h3>
+            <p>HD Display,water resistant</p>
+            <p class="price">₹3000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch pro 6"/>
+              <input type="hidden" name="price" value="3000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch17.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch pro 6"/>
+              <input type="hidden" name="price" value="3000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch17.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch18.jpg' %}" alt="Product 18">
+            <h3>Realme Watch</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹4000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Realme Watch"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch18.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Realme Watch"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch18.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch19.jpg' %}" alt="Product 19">
+            <h3>Smartwatch pro 10</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹2299</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch pro 10"/>
+              <input type="hidden" name="price" value="2299"/>
+              <input type="hidden" name="image" value="{% static 'images/watch19.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch pro 10"/>
+              <input type="hidden" name="price" value="2299"/>
+              <input type="hidden" name="image" value="{% static 'images/watch19.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch20.jpg' %}" alt="Product 20">
+            <h3>Noise 10 pro</h3>
+            <p>Pro version,water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise 10 pro"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch20.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Noise 10 pro"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch20.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch21.jpg' %}" alt="Product 21">
+            <h3>Smartwatch</h3>
+            <p>GPS and calling</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch21.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Smartwatch"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch21.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch22.jpg' %}" alt="Product 22">
+            <h3>Redmi Watch 2</h3>
+            <p>GPS, water resistant</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Redmi Watch 2"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch22.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Redmi Watch 2"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/watch22.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch23.jpg' %}" alt="Product 23">
+            <h3>Apple Watch pro</h3>
+            <p>Series 6, GPS, water resistant</p>
+            <p class="price">₹42,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Apple Watch pro"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch23.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Apple Watch pro"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch23.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/watch24.jpg' %}" alt="Product 24">
+            <h3>Apple Watch</h3>
+            <p>Series 6, GPS, water resistant</p>
+            <p class="price">₹30,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Apple Watch"/>
+              <input type="hidden" name="price" value="30000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch24.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Apple Watch"/>
+              <input type="hidden" name="price" value="30000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch24.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/watch25.jpg' %}" alt="Product 25">
+            <h3>Boat Smartwatch</h3>
+            <p>Amold,water resistant</p>
+            <p class="price">₹4000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat Smartwatch"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch25.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="smartwatch"/>
+              <input type="hidden" name="name" value="Boat Smartwatch"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/watch25.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+    </div>
+  
+</section>
+</body>
+</html>
+{% include "footer.html" %}

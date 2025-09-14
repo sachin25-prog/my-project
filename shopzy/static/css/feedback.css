@@ -1,0 +1,107 @@
+/* Basic styling for the body */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f7fa;
+    color: #333;
+}
+
+/* Form header */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Style for form container */
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Style for labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Style for inputs and select */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+/* Style for the select dropdown */
+select {
+    width: 120px;
+}
+
+/* Style for textarea */
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Button styling */
+button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* Error styling (if you plan on using JavaScript for validation) */
+input:invalid,
+select:invalid,
+textarea:invalid {
+    border: 2px solid #e74c3c;
+}
+
+/* Success styling for valid inputs */
+input:valid,
+select:valid,
+textarea:valid {
+    border: 2px solid #2ecc71;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 600px) {
+    form {
+        padding: 20px;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+        font-size: 14px;
+    }
+    
+    button[type="submit"] {
+        padding: 10px 15px;
+    }
+}

@@ -1,0 +1,143 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+
+.about-section {
+  background: url("https://source.unsplash.com/1600x600/?shopping,ecommerce") no-repeat center/cover;
+  color: #222;   
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.about-section h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #111;
+}
+
+.about-section p {
+  font-size: 1.2rem;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.8;
+  color: #333;
+}
+
+.content-section {
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  align-items: center;
+  background: #fff;
+}
+
+.content-section img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.content-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.content-text p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+
+.values {
+  background: #f0f0f0;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.values h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.value-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+
+.mission {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.mission h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.mission p {
+  max-width: 900px;
+  margin: auto;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.team {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.team h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.team p {
+  max-width: 900px;
+  margin: auto;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.8;
+}

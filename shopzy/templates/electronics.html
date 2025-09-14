@@ -1,0 +1,668 @@
+{% include "header.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/electronics.css' %}">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="content">
+    <section class="deals-section">
+      <h2>shopzy22</h2>
+      <div class="deals-row">
+        <div class="product-card">
+            <img src="{% static 'images/electronics1.jpg' %}">
+            <h3>Samsung UHD TV</h3>
+            <p>4K Ultra HD, Smart TV</p>
+            <p class="price">₹42000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung UHD TV"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung UHD TV"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics2.jpg' %}">
+            <h3>Samsung SMART TV</h3>
+            <p>Full HD, Smart TV</p>
+            <p class="price">₹44000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung SMART TV"/>
+              <input type="hidden" name="price" value="44000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung SMART TV"/>
+              <input type="hidden" name="price" value="44000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics3.jpg' %}">
+            <h3>Sony BAIRAVA</h3>
+            <P>Noise Cancelling, Over-Ear</P>
+            <p class="price">₹55000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Sony BAIRAVA"/>
+              <input type="hidden" name="price" value="55000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Sony BAIRAVA"/>
+              <input type="hidden" name="price" value="55000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics4.jpg' %}">
+            <h3>Smart TV</h3>
+            <p>4K Ultra HD, Smart TV</p>
+            <p class="price">₹56700</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Smart TV"/>
+              <input type="hidden" name="price" value="56700"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics4.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Smart TV"/>
+              <input type="hidden" name="price" value="56700"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics4.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics5.jpg' %}">
+            <h3>Samsung ULTRA</h3>
+            <P>4K Ultra HD, Smart TV</P>
+            <p class="price">₹40000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung ULTRA"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics5.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung ULTRA"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics5.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics6.jpg' %}">
+            <h3>Trimmer Ultra</h3>
+            <p>Best quality,4000 mAh</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Ultra"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics6.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Ultra"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics6.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics7.jpg' %}">
+            <h3>Trimmer Pro</h3>
+            <p>Best quality,6000 mAh</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Pro"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics7.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Pro"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics7.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics8.jpg' %}">
+            <h3>Trimmer Ultra</h3>
+            <p>Best quality,4000 mAh</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Ultra"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics8.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Ultra"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics8.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics9.jpg' %}">
+            <h3>Trimmer Basic</h3>
+            <p>Best quality,3000 mAh</p>
+            <p class="price">₹500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Basic"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics9.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Trimmer Basic"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics9.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics10.jpg' %}">
+            <h3>Cannon Printer</h3>
+            <p>Best quality,Wireless</p>
+            <p class="price">₹15000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Cannon Printer"/>
+              <input type="hidden" name="price" value="15000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics10.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Cannon Printer"/>
+              <input type="hidden" name="price" value="15000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics10.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics11.jpg' %}">
+            <h3>Sony Printer</h3>
+            <p>Best quality,Wireless</p>
+            <p class="price">₹10000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Sony Printer"/>
+              <input type="hidden" name="price" value="10000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics11.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Sony Printer"/>
+              <input type="hidden" name="price" value="10000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics11.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics12.jpg' %}">
+            <h3>Cannon Printer</h3>
+            <p>Good quality,Wireless</p>
+            <p class="price">₹15000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Cannon Printer"/>
+              <input type="hidden" name="price" value="15000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics12.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Cannon Printer"/>
+              <input type="hidden" name="price" value="15000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics12.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics13.jpg' %}">
+            <h3>Cannon Big Printer</h3>
+            <p>Best quality,Wireless</p>
+            <p class="price">₹42000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Cannon Big Printer"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics13.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Cannon Big Printer"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics13.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics14.jpg' %}">
+            <h3>Colour Printer</h3>
+            <p>Good quality,Bluetooth</p>
+            <p class="price">₹82000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Colour Printer"/>
+              <input type="hidden" name="price" value="82000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics14.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Colour Printer"/>
+              <input type="hidden" name="price" value="82000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics14.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics15.jpg' %}">
+            <h3>HP USB</h3>
+            <p>Storage 16 GB,USB</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="HP USB"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics15.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="HP USB"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics15.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics16.jpg' %}">
+            <h3>HP USB</h3>
+            <p>Storage 32 GB,USB</p>
+            <p class="price">₹400</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="HP USB"/>
+              <input type="hidden" name="price" value="400"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics16.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="HP USB"/>
+              <input type="hidden" name="price" value="400"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics16.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics17.jpg' %}">
+            <h3>Samsung USB</h3>
+            <p>Storage 16 GB,USB</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung USB"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics17.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Samsung USB"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics17.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics18.jpg' %}">
+            <h3>Micro Drive</h3>
+            <p>Storage 32 GB,USB</p>
+            <p class="price">₹300</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Micro Drive"/>
+              <input type="hidden" name="price" value="300"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics18.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Micro Drive"/>
+              <input type="hidden" name="price" value="300"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics18.jpg' %}"/>
+              <button type="submit">BUY</button>
+
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics19.jpg' %}">
+            <h3>USB Hub </h3>
+            <p>Storage 64 GB,USB</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="USB Hub"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics19.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="USB Hub"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics19.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics20.jpg' %}">
+            <h3>Charger</h3>
+            <p>Fast charging,good quality</p>
+            <p class="price">₹260</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="charger"/>
+              <input type="hidden" name="price" value="260"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics20.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="charger"/>
+              <input type="hidden" name="price" value="260"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics20.jpg' %}"/>
+              <button type="submit">BUY</button>
+
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics21.jpg' %}">
+            <h3>Charger Normal</h3>
+            <p>Fast charging,good quality</p>
+            <p class="price">₹1349</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="charger Normal"/>
+              <input type="hidden" name="price" value="1349"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics21.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="charger Normal"/>
+              <input type="hidden" name="price" value="1349"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics21.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics22.jpg' %}">
+            <h3>Car charger</h3>
+            <p>Fast charging,good quality</p>
+            <p class="price">₹500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Car charger"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics22.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Car charger"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics22.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics23.jpg' %}">
+            <h3>Ralme charger</h3>
+            <p>Fast charging,5000mah capacity</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Ralme charger"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics23.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Ralme charger"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics23.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics24.jpg' %}">
+            <h3>Redmi charger</h3>
+            <p>Fast charging,5000mah capacity</p>
+            <p class="price">₹4000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Redmi charger"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics24.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+             <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Redmi charger"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics24.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics25.jpg' %}">
+            <h3>Power Bank</h3>
+            <p>Fast charging,5000mah capacity</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronic25.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronic25.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics26.jpg' %}">
+            <h3>Power Bank</h3>
+            <p>Fast charging,good quality</p>
+            <p class="price">₹1500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank"/>
+              <input type="hidden" name="price" value="1500"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics26.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank"/>
+              <input type="hidden" name="price" value="1500"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics26.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics27.jpg' %}">
+            <h3>Magnet Charger</h3>
+            <p>Super Charger</p>
+            <p class="price">₹999</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Magnet Charger"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics27.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Magnet Charger"/>
+              <input type="hidden" name="price" value="999"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics27.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics28.jpg' %}">
+            <h3>Power Bank pro</h3>
+            <p>7000mah capacity</p>
+            <p class="price">₹4000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank pro"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics28.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank pro"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics28.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/electronics29.jpg' %}">
+            <h3>Power Bank</h3>
+            <p>Fast charging,7000mah capacity</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics29.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="electronics"/>
+              <input type="hidden" name="name" value="Power Bank"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/electronics29.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+  {% include "footer.html" %}
+</div>
+
+</body>
+</html>

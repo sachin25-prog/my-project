@@ -1,0 +1,468 @@
+{% include 'header.html' %}
+{% load static %} 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/laptop.css' %}">
+</head>
+<body>
+  <section class="deals-section">
+    <h2>shopzy22</h2>
+    <div class="deals-row">
+        <div class="product-card">
+            <img src="{% static 'images/lenova1.jpg' %}" alt="Product 1">
+            <h3>Lenova IdeaPad Slim 3</h3>
+            <p>i5 12th Gen 12450H(16 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹50,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova IdeaPad Slim 3"/>
+              <input type="hidden" name="price" value="50000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova IdeaPad Slim 3"/>
+              <input type="hidden" name="price" value="50000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/lenova2.jpg' %}" alt="Product 2">
+            <h3>Lenova LOQ</h3>
+            <p>16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics</p>
+            <p class="price">₹62,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova LOQ"/>
+              <input type="hidden" name="price" value="62000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova LOQ"/>
+              <input type="hidden" name="price" value="62000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/lenova3.jpg' %}" alt="Product 3">
+            <h3>Lenova IdeaPad Slim3</h3>
+            <p>i5 12th Gen 12450H(8 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹72,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova IdeaPad Slim3"/>
+              <input type="hidden" name="price" value="72000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova IdeaPad Slim3"/>
+              <input type="hidden" name="price" value="72000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/lenova4.jpg' %}" alt="Product 4">
+            <h3>Lenova 12th Generation</h3>
+            <p>(8 GB/512 GB SSD/Windows 11 Home) </p>
+            <p class="price">₹32,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova 12th Generation"/>
+              <input type="hidden" name="price" value="32000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova4.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova 12th Generation"/>
+              <input type="hidden" name="price" value="32000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova4.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/lenova5.jpg' %}" alt="Product 5">
+            <h3>Lenova LOQ 151RH8</h3>
+            <p>(16 GB/512 GB SSD/Windows 11 Home) </p>
+            <p class="price">₹62,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova LOQ 151RH8"/>
+              <input type="hidden" name="price" value="62000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova5.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="Lenova LOQ 151RH8"/>
+              <input type="hidden" name="price" value="62000"/>
+              <input type="hidden" name="image" value="{% static 'images/lenova5.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+
+
+        <div class="product-card">
+            <img src="{% static 'images/hp1.jpg' %}" alt="Product 6">
+            <h3>HP LAPTOP</h3>
+            <p>(4 GB/1 TB HDD/Windows 10 Home)</p>
+            <p class="price">₹40,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/hp2.jpg' %}" alt="Product 7">
+            <h3>HP I5 core</h3>
+            <p>i5 LAPTOP (8 GB/1 TB HDD/Windows 10 Home) </p>
+            <p class="price">₹50,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP I5 core"/>
+              <input type="hidden" name="price" value="50000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP I5 core"/>
+              <input type="hidden" name="price" value="50000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/hp3.jpg' %}" alt="Product 8">
+            <h3>HP LAPTOP</h3>
+            <p>i3 10th Gen 1005G1(4 GB/1 TB HDD/Windows 10 Home) </p>
+            <p class="price">₹40,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/hp4.jpg' %}" alt="Product 9">
+            <h3>HP LAPTOP</h3>
+            <p> i5 10th Gen 1035G4(8 GB/512 GB SSD/Windows 10 Pro)</p>
+            <p class="price">₹60,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="60000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp4.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="60000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp4.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/hp5.jpg' %}" alt="Product 10">
+            <h3>HP LAPTOP</h3>
+            <p> i5 13th Gen(16 GB/512 GB SSD/Windows 11 Home) </p>
+            <p class="price">₹70,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="70000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp5.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="HP LAPTOP"/>
+              <input type="hidden" name="price" value="70000"/>
+              <input type="hidden" name="image" value="{% static 'images/hp5.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/dell1.jpg' %}" alt="Product 11">
+            <h3>DELL</h3>
+            <p> i3 12th Gen 1215U(16 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹60,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="60000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="60000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/dell2.jpg' %}" alt="Product 12">
+            <h3>DELL</h3>
+            <p>i3 13th Gen 1305U(16 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹70,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="70000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="70000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/dell3.jpg' %}" alt="Product 13">
+            <h3>DELL</h3>
+            <p>i5 13th Gen - (16 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹80,000</p>
+           <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="80000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="80000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/dell4.jpg' %}" alt="Product 14">
+            <h3>DELL</h3>
+            <p>i5 13th Gen 13450HX(16 GB/1 TB SSD/Windows 11 Home) </p>
+            <p class="price">₹42,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell4.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/dell4.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+
+        <div class="product-card">
+            <img src="{% static 'images/redmi1.jpg' %}" alt="Product 15">
+            <h3>REDMI</h3>
+            <p>i5 13th(16 GB/1 TB SSD/Windows 11 Home)</p>
+            <p class="price">₹70,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="70000"/>
+              <input type="hidden" name="image" value="{% static 'images/redmi1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="DELL"/>
+              <input type="hidden" name="price" value="70000"/>
+              <input type="hidden" name="image" value="{% static 'images/redmi1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/accer1.jpg' %}" alt="Product 16">
+            <h3>ACER</h3>
+            <p>(16 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹32,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ACER"/>
+              <input type="hidden" name="price" value="32000"/>
+              <input type="hidden" name="image" value="{% static 'images/accer1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ACER"/>
+              <input type="hidden" name="price" value="32000"/>
+              <input type="hidden" name="image" value="{% static 'images/accer1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/accer2.jpg' %}" alt="Product 17">
+            <h3>ACER</h3>
+            <p> Acer Aspire 3(8 GB/256 GB SSD/Windows 11 Home) </p>
+            <p class="price">₹42,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ACER"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/accer2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ACER"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/accer2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+
+        <div class="product-card">
+            <img src="{% static 'images/assus1.jpg' %}" alt="Product 18">
+            <h3>ASUS</h3>
+            <p>i5 13th Gen 13420H(16 GB/512 GB SSD/Windows 11 Home)</p>
+            <p class="price">₹50,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ASUS"/>
+              <input type="hidden" name="price" value="50000"/>
+              <input type="hidden" name="image" value="{% static 'images/assus1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ASUS"/>
+              <input type="hidden" name="price" value="50000"/>
+              <input type="hidden" name="image" value="{% static 'images/assus1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+         <div class="product-card">
+            <img src="{% static 'images/assus2.jpg' %}" alt="Product 19">
+            <h3>ASUS</h3>
+            <p>i3 12th(8 GB/512 GB SSD/Windows 11 Home/8 GB Graphics)</p>
+            <p class="price">₹62,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ASUS"/>
+              <input type="hidden" name="price" value="62000"/>
+              <input type="hidden" name="image" value="{% static 'images/assus2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ASUS"/>
+              <input type="hidden" name="price" value="62000"/>
+              <input type="hidden" name="image" value="{% static 'images/assus2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+         <div class="product-card">
+            <img src="{% static 'images/assus3.jpg' %}" alt="Product 20">          <h3>ASUS</h3>
+            <p> 8 GB/512 GB SSD/Windows 11 Home</p>
+            <p class="price">₹42,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ASUS"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/assus3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="laptop"/>
+              <input type="hidden" name="name" value="ASUS"/>
+              <input type="hidden" name="price" value="42000"/>
+              <input type="hidden" name="image" value="{% static 'images/assus3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+    </div>
+</section>
+</body>
+</html>
+
+{% include 'footer.html' %}

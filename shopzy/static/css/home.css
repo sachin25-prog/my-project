@@ -1,0 +1,104 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Deals Section */
+.deals-section {
+  padding: 30px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.deals-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Product Grid */
+.deals-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Product Card */
+.product-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;   /* keeps image aspect ratio */
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #f0f4ff, #e0e7ff); /* soft blue gradient */
+  padding: 15px;  /* adds spacing so image doesn’t touch edges */
+}
+
+
+.product-card h3 {
+  font-size: 18px;
+  margin: 8px 0;
+  color: #222;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.product-card .price {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+  color: #e63946;
+}
+
+/* Links */
+.product-card a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .deals-row {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .deals-section h2 {
+    font-size: 22px;
+  }
+
+  .product-card h3 {
+    font-size: 16px;
+  }
+
+  .product-card .price {
+    font-size: 14px;
+  }
+}

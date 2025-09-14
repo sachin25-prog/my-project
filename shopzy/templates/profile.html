@@ -1,0 +1,43 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopzy</title>
+    <link rel="stylesheet" href="{% static 'css/profile.css' %}">
+</head>
+<body>
+
+{% include 'header.html' %}
+
+<div class="account-container">
+  <div class="account-card">
+    <h2>User Account Details</h2>
+    <table class="account-table">
+      <tr>
+        <th><strong>Name :</strong></th>
+        <td><p>{{ user.name }}</p></td>
+      </tr>
+      <tr>
+        <th><strong>Email ID :</strong></th>
+        <td>
+          <p id="user-email">{{ user.email }}</p>
+          <button id="copy-email" class="copy-btn">Copy Email</button>
+        </td>
+      </tr>
+      <tr>
+        <th><strong>Mobile No :</strong></th>
+        <td><p>{{ user.phone }}</p></td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+{% include 'footer.html' %}
+
+<!-- Load JavaScript -->
+
+</body>
+</html>

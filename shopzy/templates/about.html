@@ -1,0 +1,76 @@
+{% load static %}
+{% include 'header.html' %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/about.css' %}">
+</head>
+<body>
+
+  <section class="about-section">
+    <h1>About Us</h1>
+    <p>Welcome to Shopzy, your trusted e-commerce destination for fashion, electronics, and lifestyle products. 
+       We started our journey with a simple vision: to make online shopping easy, affordable, and reliable for everyone. 
+       Today, we are proud to serve thousands of happy customers every day.</p>
+  </section>
+
+  <section class="content-section">
+    <img src="{% static 'images/about1.jpg' %}" alt="E-commerce">
+    <div class="content-text">
+      <h2>Who We Are</h2>
+      <p>At Shopzy, we are more than just an online store. We are a team of passionate people who believe in delivering happiness 
+         to your doorstep. From fashion to electronics, we bring a wide variety of products that suit your style and needs.</p>
+      <p>Our company was built with a strong belief that online shopping should be seamless and stress-free. We carefully select 
+         products, maintain strict quality checks, and ensure that every order you place with us brings you joy.</p>
+      <p>We continuously innovate and update our collections so you can always stay ahead with the latest trends. 
+         Whether it's a small purchase or a big one, every customer matters to us equally.</p>
+    </div>
+  </section>
+
+  <section class="values">
+    <h2>Our Values</h2>
+    <div class="value-cards">
+      <div class="card">
+        <h3>Quality</h3>
+        <p>We ensure every product we sell meets the highest standards of quality and reliability.</p>
+      </div>
+      <div class="card">
+        <h3>Trust</h3>
+        <p>With secure payment and reliable service, we aim to build long-term trust with our customers.</p>
+      </div>
+      <div class="card">
+        <h3>Innovation</h3>
+        <p>We embrace modern technology and trends to keep your shopping experience exciting and fresh.</p>
+      </div>
+      <div class="card">
+        <h3>Customer First</h3>
+        <p>Every decision we make is centered around providing the best service and satisfaction to our customers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission">
+    <h2>Our Mission & Vision</h2>
+    <p>Our mission is to make online shopping accessible to everyone, everywhere. We want to break barriers of distance, 
+       affordability, and availability so that people from all walks of life can enjoy quality products with ease.</p>
+    <p>Our vision is to become the most customer-centric e-commerce platform where people can discover anything they 
+       want to buy — all while enjoying transparency, trust, and timely delivery.</p>
+  </section>
+
+  <section class="team">
+    <h2>Our Team</h2>
+    <p>Behind Shopzy is a passionate team of dreamers, creators, and problem solvers. 
+       From customer support to logistics, marketing to tech development, every team member works tirelessly 
+       to provide a smooth shopping experience for you.</p>
+    <p>We believe teamwork and collaboration are the backbone of our success, and we are always looking for new ways 
+       to grow together with our community of customers.</p>
+  </section>
+
+</body>
+</html>
+
+{% include 'footer.html' %}

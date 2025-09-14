@@ -1,0 +1,61 @@
+{% include "header.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/success.css' %}">
+</head>
+<body>
+
+<div class="success-box">
+  <h2>🎉 Order Placed Successfully!</h2>
+
+
+  <div class="order-details">
+    {% if order.image %}
+      <img src="{{ order.image.url }}" alt="{{ order.name }}" class="success-img">
+    {% endif %}
+    <h3>{{ order.name }}</h3>
+    <p><b>Price:</b> ₹{{ order.price }}</p>
+    <p><b>Quantity:</b> {{ order.quantity }}</p>   
+    <p><b>Total:</b> ₹{{ order.total }}</p>
+    <p><b>GST:</b> ₹{{ order.gst_amount }}</p>
+    <p><b>Discount:</b> ₹{{ order.discount_amount }}</p>
+    <h3 style="color:green;"><b>Final Amount:</b> ₹{{ order.final_total }}</h3>
+  </div>
+
+  
+  <div class="customer-details">
+    <h3>👤 Customer Info</h3>
+    <p><b>Name:</b> {{ order.fullname }}</p>  
+    <p><b>Email:</b> {{ order.email }}</p>
+    <p><b>Phone:</b> {{ order.phone }}</p>
+    <p><b>Address:</b> {{ order.address }}</p>
+    <div style="width: 70%; height: 200px">
+          <iframe
+            src="https://www.google.com/maps?q={{ order.address|urlencode }}&output=embed"
+            width="70%"
+            height="100%"
+            style="border: 0; border-radius: 10px"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+  </div>
+
+ 
+  <form action="/home/">
+    <button type="submit" class="btn primary">🏠 Back to Home</button>
+  </form>
+  <form action="/feedback/">
+    <button type="submit" class="btn secondary">📦 Feedback</button>
+  </form>
+</div>
+
+{% include "footer.html" %}
+</body>
+</html>

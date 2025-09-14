@@ -1,0 +1,91 @@
+/* General Reset */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Success Box Container */
+.success-box {
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.success-box h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 25px;
+}
+
+/* Order Details */
+.order-details,
+.customer-details {
+  margin-bottom: 30px;
+}
+
+.order-details h3,
+.customer-details h3 {
+  color: #1565c0;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Product Image */
+.success-img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 8px;
+}
+
+/* Info Text */
+p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+/* Highlighted Final Amount */
+.order-details h3 b {
+  color: #d84315;
+}
+
+/* Button */
+.btn.primary {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn.primary:hover {
+  background-color: #125ea5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .success-box {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .success-img {
+    max-width: 150px;
+  }
+}

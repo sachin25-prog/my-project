@@ -1,0 +1,467 @@
+{% include 'header.html' %}
+{% load static %} 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopzy</title>
+  <link rel="stylesheet" href="{% static 'css/laptop.css' %}">
+</head>
+<body>
+  <section class="deals-section">
+    <h2>shopzy22</h2>
+    <div class="deals-row">
+        <div class="product-card">
+            <img src="{% static 'images/toy1.jpg' %}" alt="Product 1">
+            <h3>Toys BOX</h3>
+            <p>Plastic Toy Set</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Toys BOX"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy1.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Toys BOX"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy1.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy2.jpg' %}" alt="Product 2">
+            <h3>Teddy</h3>
+            <p>children's soft toy</p>
+            <p class="price">₹500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Teddy"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/toy2.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Teddy"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/toy2.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy3.jpg' %}" alt="Product 3">
+            <h3>Big Teddy</h3>
+            <p>Rose colour</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Big Teddy"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy3.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Big Teddy"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy3.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy4.jpg' %}" alt="Product 4">
+            <h3>Roboat Toy</h3>
+            <p>Black colour</p>
+            <p class="price">₹400</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Roboat Toy"/>
+              <input type="hidden" name="price" value="400"/>
+              <input type="hidden" name="image" value="{% static 'images/toy4.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Roboat Toy"/>
+              <input type="hidden" name="price" value="400"/>
+              <input type="hidden" name="image" value="{% static 'images/toy4.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy5.jpg' %}" alt="Product 5">
+            <h3>Small Car</h3>
+            <p>Yellow colour</p>
+            <p class="price">₹200</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Small Car"/>
+              <input type="hidden" name="price" value="200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy5.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Small Car"/>
+              <input type="hidden" name="price" value="200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy5.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+
+
+        <div class="product-card">
+            <img src="{% static 'images/toy6.jpg' %}" alt="Product 6">
+            <h3>Car Big</h3>
+            <p>Red colour</p>
+            <p class="price">₹40,000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Car Big"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy6.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Car Big"/>
+              <input type="hidden" name="price" value="40000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy6.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy7.jpg' %}" alt="Product 7">
+            <h3>Building Toy</h3>
+            <p>Plastic Toy</p>
+            <p class="price">₹500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Building Toy"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/toy7.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Building Toy"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/toy7.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy8.jpg' %}" alt="Product 8">
+            <h3>Spider Bike</h3>
+            <p>Small Bike</p>
+            <p class="price">₹2000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Spider Bike"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy8.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Spider Bike"/>
+              <input type="hidden" name="price" value="2000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy8.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy9.jpg' %}" alt="Product 9">
+            <h3>Remote Control Car</h3>
+            <p>Fast and Furious Remote Control Car</p>
+            <p class="price">₹6000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Remote Control Car"/>
+              <input type="hidden" name="price" value="6000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy9.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Remote Control Car"/>
+              <input type="hidden" name="price" value="6000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy9.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy10.jpg' %}" alt="Product 10">
+            <h3>Bubbles</h3>
+            <p>Child's Toy</p>
+            <p class="price">₹700</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Bubbles"/>
+              <input type="hidden" name="price" value="700"/>
+              <input type="hidden" name="image" value="{% static 'images/toy10.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Bubbles"/>
+              <input type="hidden" name="price" value="700"/>
+              <input type="hidden" name="image" value="{% static 'images/toy10.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/toy11.jpg' %}" alt="Product 11">
+            <h3>Baby Toy</h3>
+            <p>Soft and cuddly baby toy</p>
+            <p class="price">₹600</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Baby Toy"/>
+              <input type="hidden" name="price" value="600"/>
+              <input type="hidden" name="image" value="{% static 'images/toy11.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Baby Toy"/>
+              <input type="hidden" name="price" value="600"/>
+              <input type="hidden" name="image" value="{% static 'images/toy11.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy12.jpg' %}" alt="Product 12">
+            <h3>Phone Toy</h3>
+            <p>Child's Toy</p>
+            <p class="price">₹700</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Phone Toy"/>
+              <input type="hidden" name="price" value="700"/>
+              <input type="hidden" name="image" value="{% static 'images/toy12.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Phone Toy"/>
+              <input type="hidden" name="price" value="700"/>
+              <input type="hidden" name="image" value="{% static 'images/toy12.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy13.jpg' %}" alt="Product 13">
+            <h3>Telescope Toy</h3>
+            <p>Explore the universe with this telescope toy</p>
+            <p class="price">₹800</p>
+           <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Telescope Toy"/>
+              <input type="hidden" name="price" value="800"/>
+              <input type="hidden" name="image" value="{% static 'images/toy13.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Telescope Toy"/>
+              <input type="hidden" name="price" value="800"/>
+              <input type="hidden" name="image" value="{% static 'images/toy13.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy14.jpg' %}" alt="Product 14">
+            <h3>Table Toy</h3>
+            <p>Kids Table Toy</p>
+            <p class="price">₹4200</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Table Toy"/>
+              <input type="hidden" name="price" value="4200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy14.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Table Toy"/>
+              <input type="hidden" name="price" value="4200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy14.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy15.jpg' %}" alt="Product 15">
+            <h3>Elephant Teddy</h3>
+            <p>Cuddly elephant teddy bear for kids</p>
+            <p class="price">₹700</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Elephant Teddy"/>
+              <input type="hidden" name="price" value="700"/>
+              <input type="hidden" name="image" value="{% static 'images/toy15.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Elephant Teddy"/>
+              <input type="hidden" name="price" value="700"/>
+              <input type="hidden" name="image" value="{% static 'images/toy15.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/toy16.jpg' %}" alt="Product 16">
+            <h3>House Building</h3>
+            <p>Creative house building blocks for kids</p>
+            <p class="price">₹3200</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="House Building"/>
+              <input type="hidden" name="price" value="3200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy16.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="House Building"/>
+              <input type="hidden" name="price" value="3200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy16.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+        <div class="product-card">
+            <img src="{% static 'images/toy17.jpg' %}" alt="Product 17">
+            <h3>Cotton Candy</h3>
+            <p> Fluffy cotton candy maker for kids </p>
+            <p class="price">₹4000</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Cotton Candy"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy17.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Cotton Candy"/>
+              <input type="hidden" name="price" value="4000"/>
+              <input type="hidden" name="image" value="{% static 'images/toy17.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+
+
+        <div class="product-card">
+            <img src="{% static 'images/toy18.jpg' %}" alt="Product 18">
+            <h3>Plastic Eggs</h3>
+            <p>Colorful plastic eggs for kids</p>
+            <p class="price">₹500</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Plastic Eggs"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/toy18.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Plastic Eggs"/>
+              <input type="hidden" name="price" value="500"/>
+              <input type="hidden" name="image" value="{% static 'images/toy18.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+         <div class="product-card">
+            <img src="{% static 'images/toy19.jpg' %}" alt="Product 19">
+            <h3>Watch Toy</h3>
+            <p>Colorful watch toy for kids</p>
+            <p class="price">₹620</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Watch Toy"/>
+              <input type="hidden" name="price" value="620"/>
+              <input type="hidden" name="image" value="{% static 'images/toy19.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Watch Toy"/>
+              <input type="hidden" name="price" value="620"/>
+              <input type="hidden" name="image" value="{% static 'images/toy19.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+         <div class="product-card">
+            <img src="{% static 'images/toy20.jpg' %}" alt="Product 20">
+            <h3>Toy Camera</h3>
+            <p>Colorful toy camera for kids</p>
+            <p class="price">₹1,200</p>
+            <form method="POST" action="/Addcart/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Toy Camera"/>
+              <input type="hidden" name="price" value="1200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy20.jpg' %}"/>
+              <button type="submit">Add to Cart</button>
+            </form>
+            <form method="POST" action="/buy/">
+              {% csrf_token %}
+              <input type="hidden" name="category" value="toys"/>
+              <input type="hidden" name="name" value="Toy Camera"/>
+              <input type="hidden" name="price" value="1200"/>
+              <input type="hidden" name="image" value="{% static 'images/toy20.jpg' %}"/>
+              <button type="submit">BUY</button>
+            </form>
+        </div>
+    </div>
+</section>
+</body>
+</html>
+
+{% include 'footer.html' %}
